@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>朝の4時よ！これから走りに出るんでしょ？</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>朝の4時よ！<br>これから走りに出るんでしょ？</h1>
+        <div id="clock" class="clock">--:--:--</div>
+        <div id="status" class="status">Waiting for 04:00 AM...</div>
+        
+        <div class="controls">
+            <button id="test-btn">Test Alarm</button>
+        </div>
+        
+        <p style="margin-top: 2rem; font-size: 0.8rem; opacity: 0.5;">
+            Note: Keep this tab open and your device awake.
+        </p>
+    </div>
+
+    <div class="alarm-container">
+        <img src="alarm_image.jpg" alt="Wake up!" class="alarm-image">
+        <div class="alarm-message">
+            朝の4時よ！<br>これから走りに出るんでしょ？
+        </div>
+        <button id="stop-btn" class="stop-btn">I'M AWAKE!</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
